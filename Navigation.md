@@ -1,6 +1,7 @@
 # Branches
 
-## [main](https://github.com/joe-scotto/keyboards) - Case files and keymaps made by me for keyboards made by me. 
+## [main](https://github.com/joe-scotto/keyboards)
+Case files and keymaps made by me for keyboards made by me. 
 
 -   [Scotto9](https://github.com/joe-scotto/keyboards/tree/main/Scotto9) - A 9 key handwired macropad.
 -   [Scotto36](https://github.com/joe-scotto/keyboards/tree/main/Scotto36) - A 36 key handwired ortholinear ergo keyboard.
@@ -15,7 +16,9 @@
 -   [ScottoSplit](https://github.com/joe-scotto/keyboards/tree/main/ScottoSplit) - A 36 key column staggered split keyboard that uses VGA interconnects.
 -   [Scotto34](https://github.com/joe-scotto/keyboards/tree/main/Scotto34) - A 34 ortholinear board that uses choc switches and mounts the controller on top.
 
-## [other](https://github.com/joe-scotto/keyboards/tree/other) - Case files and keymaps made by me for keyboards not made by me. 
+## [other](https://github.com/joe-scotto/keyboards/tree/other)
+Case files and keymaps made by me for keyboards **not** made by me. 
+
 -   [Iris](https://github.com/joe-scotto/keyboards/tree/other/Iris) - Tenting middle layer and keymap.
 -   [CRKBD](https://github.com/joe-scotto/keyboards/tree/other/CRKBD) - Case files along with both [QMK](https://github.com/qmk/qmk_firmware) and [ZMK](https://github.com/zmkfirmware/zmk) keymaps.
 -   [Ortho48](https://github.com/joe-scotto/keyboards/tree/other/Ortho48) - Case and keymap.

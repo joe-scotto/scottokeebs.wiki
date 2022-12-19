@@ -1,4 +1,4 @@
-# Repository
+# Keyboard
 The repo is laid out in such a way that it should be simple to navigate, however, here is some more information to make it more clear.
 - Under each keyboard, there will be a few possible folders.
     - **QMK / ZMK** - Code to build the keyboard firmware.

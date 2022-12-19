@@ -1,9 +1,13 @@
+# Repository
 The repo is laid out in such a way that it should be simple to navigate, however, here is some more information to make it more clear.
 - Under each keyboard, there will be a few possible folders.
     - **QMK / ZMK** - Code to build the keyboard firmware.
     - **Case** - 3D print files for the keyboard.
     - **Plate** - Files for the plate, typically a KLE layout.
     - **Firmware** - Compiled firmware files, typically in Colemak.
+
+
+# Branches
 
 ## [main](https://github.com/joe-scotto/keyboards)
 Case files and keymaps made by me for keyboards made by me. 

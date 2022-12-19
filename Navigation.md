@@ -16,6 +16,15 @@ Case files and keymaps made by me for keyboards made by me.
 -   [ScottoSplit](https://github.com/joe-scotto/keyboards/tree/main/ScottoSplit) - A 36 key column staggered split keyboard that uses VGA interconnects.
 -   [Scotto34](https://github.com/joe-scotto/keyboards/tree/main/Scotto34) - A 34 ortholinear board that uses choc switches and mounts the controller on top.
 
+## [abandoned](https://github.com/joe-scotto/keyboards/tree/abandoned)
+Boards that I gave up on for any reason.
+
+- [ScottoCross](https://github.com/joe-scotto/keyboards/tree/abandoned/ScottoCross) - A 4x12 ortholinear board with a 7u spacebar. I got as far as printing it and then deciding that it wouldn't be very useful for me.
+
+
+<!-- ## [community](https://github.com/joe-scotto/keyboards)
+Community contributions to boards, code, etc. -->
+
 ## [other](https://github.com/joe-scotto/keyboards/tree/other)
 Case files and keymaps made by me for keyboards **not** made by me. 
 

@@ -1,5 +1,5 @@
-# Welcome to the ScottoKeebs wiki!
+# ScottoKeebs Wiki
+Here you will find lots of information related to the project.
 
-Here you will be able to find a lot of information related to this project.
-
-
+1. FAQ
+2. 

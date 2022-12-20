@@ -1,13 +1,9 @@
 
-1. Can I sell any of these keyboards?
-    - **No, absolutely not**. 
-
-I release these for free so people can build them, not make a profit off them. Refer to the repository license or included within each keyboards folder for specifics.
+1. Can I use any of these files for commercial use?
+    - **No, absolutely not.** I release these for free so people can build them, not make a profit off them. Refer to the repository license or the one included within each keyboard folder for specifics.
     
-# Can I buy one from you?
-Yes. 
-
-The project will remain free but to support it and myself, I do offer cases, builds, and kits over at [scottokeebs.com](http://scottokeebs.com)
+2. Can I buy one from you?
+    - **Yes.** The project will remain free but to support it and myself, I do offer cases, builds, and kits over at [scottokeebs.com](http://scottokeebs.com)
     
 -   Why do you use so many standoffs and screws in your builds?
     -   Since my boards use 3D printed plates, this gives them much better stability. It also helps improve stabilizer performance for keys that require them.
@@ -19,4 +15,4 @@ The project will remain free but to support it and myself, I do offer cases, bui
     -   This most likely means the board hasn't been merged into the [qmk_firmware](https://github.com/qmk/qmk_firmware) repo yet. If this is the case, you can simply copy the `QMK` folder into `qmk_firmware/keyboards/handwired/jscotto` and rename it to the respective keyboard.
     
 - Can I have just the `.hex` firmware file?
-    - Yes, in each keyboards `Firmware` directory there is a file called `default.hex` with my personal map for that board, typically in Colemak. There also might be variants of that keymap. You can use this with [QMK Toolbox](https://github.com/qmk/qmk_toolbox) if you don't want to compile the firmware yourself or run into issues.   
+    - Yes, in each keyboards `Firmware` directory I provide my personal map for that board, typically in Colemak. There also might be variants of that keymap. You can normally flash this with [QMK Toolbox](https://github.com/qmk/qmk_toolbox) if you don't want to compile the firmware yourself or run into issues.

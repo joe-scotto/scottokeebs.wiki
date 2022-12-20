@@ -1,6 +1,6 @@
 
 1. Can I use any of these files for commercial use?
-    - **No, absolutely not.** I release these for free so people can build them, not make a profit off them. Refer to the repository [license](License.md) or the one included within each keyboard folder for specifics.
+    - **No, absolutely not.** I release these for free so people can build them, not make a profit off them. Refer to the repository [license](https://github.com/joe-scotto/scottokeebs/tree/main/LICENSE.md) or the one included within each keyboard folder for specifics.
     
 2. Can I buy one from you?
     - **Yes.** The project will remain free but to support it and myself, I do offer cases, builds, and kits over at [scottokeebs.com](http://scottokeebs.com)

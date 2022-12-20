@@ -1,9 +1,13 @@
 
-1.   Can I sell any of these keyboards?
-    -   <ins>**No, absolutely not**</ins>. I release these for free so people can build them, not sell them. Refer to the license below or on each keyboard for specifics.
+1. Can I sell any of these keyboards?
+    - **No, absolutely not**. 
+
+I release these for free so people can build them, not make a profit off them. Refer to the repository license or included within each keyboards folder for specifics.
     
-2.   Do you sell any of these keyboards?
-    - Yes. The project will always remain free but to support it and myself, I do offer cases, builds, and kits over at [scottokeebs.com](http://scottokeebs.com)
+# Can I buy one from you?
+Yes. 
+
+The project will remain free but to support it and myself, I do offer cases, builds, and kits over at [scottokeebs.com](http://scottokeebs.com)
     
 -   Why do you use so many standoffs and screws in your builds?
     -   Since my boards use 3D printed plates, this gives them much better stability. It also helps improve stabilizer performance for keys that require them.

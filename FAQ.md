@@ -3,7 +3,7 @@
     - **No, absolutely not.** I release these for free so people can build them, not make a profit off them. Refer to the repository [license](https://github.com/joe-scotto/scottokeebs/tree/main/LICENSE.md) or the one included within each keyboard folder for specifics.
     
 2. Can I buy one from you?
-    - **Yes.** The project will remain free but to support it and myself, I do offer cases, builds, and kits over at [scottokeebs.com](http://scottokeebs.com)
+    - **Yes.** The project will remain free but to support it, I do offer cases, builds, kits, and more over at [scottokeebs.com](http://scottokeebs.com)
     
 -   Why do you use so many standoffs and screws in your builds?
     -   Since my boards use 3D printed plates, this gives them much better stability. It also helps improve stabilizer performance for keys that require them.
